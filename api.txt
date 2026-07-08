@@ -1,1 +1,2 @@
 API Endpoint: /users
+API Endpoint: /products
